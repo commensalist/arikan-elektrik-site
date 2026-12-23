@@ -37,13 +37,6 @@ header .dugme{min-height:44px;padding:0 18px;font-size:15px}
 .kagit{background:linear-gradient(90deg,var(--yuzey) 28%,transparent 62%),linear-gradient(var(--kareli) 1px,transparent 1px) 50% 0/32px 32px,linear-gradient(90deg,var(--kareli) 1px,transparent 1px) 50% 0/32px 32px,var(--yuzey);border-bottom:1px solid var(--cizgi)}
 .giris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,4.5vw,72px);align-items:center;padding-block:clamp(36px,4.5vw,68px)}
 .giris p.alt{font-size:1.125rem;color:var(--gri);margin-top:22px;max-width:32em}
-.pafta{background:var(--yuzey);border:1px solid var(--ink);padding:clamp(10px,1.6vw,22px) clamp(10px,1.6vw,22px) 0}
-.plan{display:block;width:100%;height:auto;color:var(--ink)}
-.plan text{font-family:var(--met)}
-.plan .hat{color:var(--vurgu)}
-.antet{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);margin:clamp(10px,1.6vw,22px) calc(-1*clamp(10px,1.6vw,22px)) 0;border-top:1px solid var(--ink);font-size:14px;line-height:1.35}
-.antet>*{padding:11px 16px;display:flex;align-items:center}.antet>*+*{border-left:1px solid var(--ink)}
-.antet svg{width:86px;height:auto;display:block}
 .kime{border-bottom:1px solid var(--cizgi)}
 .kime .ic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .kime a{display:flex;align-items:center;gap:20px;padding:30px 28px 30px 0;text-decoration:none;color:var(--ink)}
@@ -116,7 +109,6 @@ ol.adim{grid-template-columns:minmax(0,1fr)}ol.adim li{padding:0 0 28px 34px}ol.
 ol.adim li:not(:last-child)::after{top:6px;left:5.5px;right:auto;bottom:-6px;width:2px;height:auto}
 .evrakozet{grid-template-columns:minmax(0,1fr);gap:24px}.evrakozet>div{padding:0;border:0}}
 @media(max-width:600px){header .ic{height:66px}.logo svg{width:118px}.eylem .dugme{flex:1 1 auto}
-.antet{grid-template-columns:auto minmax(0,1fr);font-size:13px}.antet>:last-child{display:none}.antet>*{padding:9px 12px}.antet svg{width:70px}
 .sema{padding:28px 14px 32px}.sema span{font-size:13px}
 .son .ic{grid-template-columns:minmax(0,1fr)}.son .isaret{order:-1}.son .isaret svg{width:84px}footer span{width:100%}
 .iki{grid-template-columns:minmax(0,1fr)}.iki>div+div{border-left:0;border-top:1px solid var(--cizgi2)}}
