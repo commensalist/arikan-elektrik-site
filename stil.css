@@ -59,10 +59,6 @@ p.uzun{margin-top:20px;font-size:1.08rem;color:var(--gri);max-width:34em}
 .ayrik span{position:absolute;left:18px;bottom:14px;right:18px;font-size:14px}
 figcaption{font-size:14px;color:var(--gri);margin-top:10px}
 /* kolon şeması: beyaz çizgili saydam resim; açık temada tersine çevrilir */
-.sema{position:relative;border:1px solid var(--ink);background:var(--yuzey);padding:34px 24px 36px}
-.sema>div{position:relative}
-.sema img{display:block;width:100%;height:auto;filter:invert(.88)}
-.sema span{position:absolute;color:var(--vurgu);background:var(--yuzey);padding:1px 6px;font-weight:600;font-size:14px;line-height:1.35;white-space:nowrap}
 
 /* adımlar: tek hat üstünde düğümler */
 ol.adim{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:a}
@@ -109,7 +105,7 @@ ol.adim{grid-template-columns:minmax(0,1fr)}ol.adim li{padding:0 0 28px 34px}ol.
 ol.adim li:not(:last-child)::after{top:6px;left:5.5px;right:auto;bottom:-6px;width:2px;height:auto}
 .evrakozet{grid-template-columns:minmax(0,1fr);gap:24px}.evrakozet>div{padding:0;border:0}}
 @media(max-width:600px){header .ic{height:66px}.logo svg{width:118px}.eylem .dugme{flex:1 1 auto}
-.sema{padding:28px 14px 32px}.sema span{font-size:13px}
+
 .son .ic{grid-template-columns:minmax(0,1fr)}.son .isaret{order:-1}.son .isaret svg{width:84px}footer span{width:100%}
 .iki{grid-template-columns:minmax(0,1fr)}.iki>div+div{border-left:0;border-top:1px solid var(--cizgi2)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
